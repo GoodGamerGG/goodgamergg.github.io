@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goodgamergg.github.io/sitemap.xml
